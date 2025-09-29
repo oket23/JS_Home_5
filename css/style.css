@@ -1,0 +1,57 @@
+body {
+  font-family: Arial, sans-serif;
+  background-color: #f0f0f0;
+  display: flex;
+  justify-content: center;
+  align-items: center;
+  height: 100vh;
+  margin: 0;
+}
+
+.container {
+  text-align: center;
+}
+
+.title {
+  font-size: 32px;
+}
+
+.clock {
+  display: flex;
+  justify-content: center;
+  gap: 20px;
+  background-color: #ffffff;
+  padding: 30px 40px;
+  border-radius: 15px;
+  box-shadow: 0 8px 20px rgba(0,0,0,0.15);
+}
+
+.clock > div {
+  display: flex;
+  flex-direction: column;
+  align-items: center;
+  min-width: 100px;
+}
+
+.clockText {
+  font-size: 18px;
+  color: #555;
+  margin: 10px 0;
+  font-weight: bold;
+}
+
+.clock span {
+  font-size: 40px;
+  font-weight: bold;
+  color: #222;
+  background-color: #e0e0e0;
+  padding: 15px 20px;
+  border-radius: 10px;
+  min-width: 50px;
+  text-align: center;
+}
+
+.clock span:hover {
+  background-color: #d0d0d0;
+  transition: background-color 0.3s;
+}
